@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Devanagari", sans-serif;
+  --color-wine: #64120f;
+  --color-wine-deep: #380707;
+  --color-green: #17833f;
+  --color-green-dark: #115f2e;
+  --color-green-soft: #e9f2e6;
+  --color-gold: #e9b957;
+  --color-cream: #fff9e8;
+  --color-paper: #fffdf3;
+  --color-ink: #3d211c;
+  --color-muted: #5d5045;
+  --color-line: #e7ddcb;
+  --shadow-soft: 0 12px 30px #35200c14;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 86px;
+  }
+
+  body {
+    @apply m-0 bg-cream font-sans text-ink;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.75;
+  }
+
+  a:focus-visible,
+  summary:focus-visible {
+    @apply outline-[3px] outline-offset-4 outline-gold;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
