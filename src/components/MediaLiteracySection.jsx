@@ -23,6 +23,7 @@ export default function MediaLiteracySection() {
       <div className="mx-auto w-[92%] max-w-[1160px]">
         <div className="mb-7 grid items-end gap-3.5 lg:grid-cols-[1fr_.85fr] lg:gap-[46px]">
           <SectionHeading
+            className="md:text-left"
             eyebrow="डिजिटल स्वास्थ्य साक्षरता"
             title="ऑनलाइन स्वास्थ्य वीडियो देखते समय क्या जांचें?"
           />

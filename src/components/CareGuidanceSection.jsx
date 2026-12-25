@@ -28,12 +28,21 @@ export default function CareGuidanceSection() {
     <section className="bg-[linear-gradient(135deg,#edf3e4,#faf6e9)] py-[54px] lg:py-[70px]" id="care">
       <div className="mx-auto w-[92%] max-w-[1160px]">
         <div className="grid items-start gap-8 lg:grid-cols-[.86fr_1.14fr] lg:gap-[68px]">
-          <SectionHeading
-            className="lg:sticky lg:top-24"
-            eyebrow="दैनिक स्वास्थ्य शिक्षा"
-            title="आज से करें अपनी सेहत की बेहतर देखभाल!"
-            description="सही देखभाल की शुरुआत शरीर के संकेतों को समझने, संतुलित आदतें अपनाने और समय पर चिकित्सकीय मार्गदर्शन लेने से होती है। नीचे दिए गए बिंदु सामान्य स्वास्थ्य जागरूकता के लिए हैं।"
-          />
+          <div className="lg:sticky lg:top-24">
+            <SectionHeading
+              className="md:text-left"
+              eyebrow="दैनिक स्वास्थ्य शिक्षा"
+              title="आज से करें अपनी सेहत की बेहतर देखभाल!"
+              description="सही देखभाल की शुरुआत शरीर के संकेतों को समझने, संतुलित आदतें अपनाने और समय पर चिकित्सकीय मार्गदर्शन लेने से होती है। नीचे दिए गए बिंदु सामान्य स्वास्थ्य जागरूकता के लिए हैं।"
+            />
+            <img
+              className="mx-auto mt-4 w-full max-w-[280px] object-contain lg:mx-0"
+              src="/images/care-guidance.svg"
+              alt="पानी, संतुलित भोजन और स्वास्थ्य-जांच की सामान्य आदतों का शैक्षिक चित्र"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
           <div>
             {carePoints.map((point, index) => (
               <article className="mb-[22px] grid grid-cols-[44px_1fr] gap-4 border-b border-[#ded8c8] pb-[22px] last:mb-0 last:border-0 last:pb-0" key={point.title}>

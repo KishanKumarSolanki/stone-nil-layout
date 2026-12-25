@@ -13,7 +13,7 @@ import Footer from "./components/Footer.jsx";
 export default function App() {
   return (
     <>
-      <Header />
+      {/* <Header /> */}
       <main>
         <Hero />
         <SymptomsSection />
@@ -25,7 +25,7 @@ export default function App() {
         <UrgentHelpSection />
         <FAQSection />
       </main>
-      <Footer />
+      {/* <Footer /> */}
     </>
   );
 }

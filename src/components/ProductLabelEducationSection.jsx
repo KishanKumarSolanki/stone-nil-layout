@@ -45,7 +45,7 @@ export default function ProductLabelEducationSection() {
     <section className="bg-[linear-gradient(135deg,#fff9e8,#f8f1dd)] py-[54px] lg:py-[70px]" id="features">
       <div className="mx-auto w-[92%] max-w-[1160px]">
         <SectionHeading
-          className="mb-7 max-w-[760px]"
+          className="mb-7 max-w-[760px] md:text-left"
           eyebrow="उत्पाद लेबल व शब्दावली शिक्षा"
           title="लेबल पढ़ें—दावे को प्रमाण से अलग रखें"
           description="स्रोत चित्रों में दिए गए वेलनेस, हर्बल और गुणवत्ता-संबंधी शब्दों को समझने के लिए तीन सरल जांचें।"
@@ -61,6 +61,18 @@ export default function ProductLabelEducationSection() {
               decoding="async"
             />
             <figcaption className="mt-2.5 max-w-[270px] text-center text-xs leading-[1.65] text-muted">लेबल पर क्या लिखा है और क्या साबित होता है—दोनों अलग प्रश्न हैं।</figcaption>
+            <div className="mt-3 flex w-full max-w-[280px] items-center gap-3 rounded-lg border border-[#91643b] bg-[linear-gradient(120deg,#4b1714,#26100e)] px-3 py-2.5">
+              <img
+                className="h-20 w-16 shrink-0 object-contain [mix-blend-mode:screen]"
+                src="/images/stone-nil-bottle.png"
+                alt="लेबल-पठन के शैक्षिक उदाहरण में दिखाया गया Stone Nil पैक"
+                loading="lazy"
+                decoding="async"
+              />
+              <p className="m-0 text-[11px] leading-[1.6] text-[#f3e5c9]">
+                स्रोत चित्रों में दिखा उत्पाद-पैक—केवल लेबल समझने का उदाहरण।
+              </p>
+            </div>
           </figure>
           <div className="grid content-center gap-3">
             {lessons.map((lesson, index) => (

@@ -15,12 +15,12 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-[#ece5d8] bg-[rgba(255,253,247,0.96)] backdrop-blur-lg" id="home">
       <div className="mx-auto flex min-h-[76px] w-[92%] max-w-[1160px] items-center justify-between gap-5 max-[650px]:min-h-[68px] max-[650px]:gap-2 max-[360px]:w-[96%]">
-        <a className="inline-flex shrink-0 items-center gap-2.5 text-[17px] font-extrabold leading-tight tracking-[-0.02em] text-wine max-[650px]:text-[15.5px] max-[360px]:gap-1.5" href="#home" aria-label="Stone Nil — स्वास्थ्य शिक्षा होम">
-          <span className="grid size-[38px] shrink-0 place-items-center rounded-full bg-green text-xl text-cream max-[650px]:size-[34px] max-[360px]:size-8" aria-hidden="true">✳</span>
-          <span>
-            Stone Nil
-            <small className="mt-0.5 block text-[11px] font-semibold tracking-[0.02em] text-[#6e5f55] max-[360px]:hidden">स्वास्थ्य शिक्षा मार्गदर्शिका</small>
-          </span>
+        <a className="inline-flex shrink-0 overflow-hidden rounded-[3px] border border-[#4f1310] shadow-sm" href="#home">
+          <img
+            className="h-[39px] w-[117px] object-contain"
+            src="/images/stone-nil-logo.png"
+            alt="Stone Nil — स्वास्थ्य शिक्षा मार्गदर्शिका"
+          />
         </a>
         <nav className="hidden items-center gap-3 text-[12px] font-bold text-[#50221b] xl:gap-5 xl:text-[13px] lg:flex" aria-label="मुख्य नेविगेशन">
           {navigationLinks.map(([href, label]) => (

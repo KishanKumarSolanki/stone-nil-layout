@@ -32,7 +32,7 @@ export default function FAQSection() {
     <section className="bg-paper py-[54px] lg:py-[70px]" id="faq">
       <div className="mx-auto grid w-[92%] max-w-[1160px] items-start gap-8 lg:grid-cols-[.68fr_1.32fr] lg:gap-[70px]">
         <SectionHeading
-          className="max-w-none"
+          className="max-w-none md:text-left"
           eyebrow="स्पष्ट शैक्षिक उत्तर"
           title="सामान्य सवाल"
           description="आम जागरूकता के लिए सरल उत्तर—व्यक्तिगत स्वास्थ्य निर्णय के लिए योग्य चिकित्सक से परामर्श लें।"

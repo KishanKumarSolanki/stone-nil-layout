@@ -20,6 +20,7 @@ export default function LabReportSection() {
       <div className="mx-auto grid w-[92%] max-w-[1160px] grid-cols-1 items-center gap-[30px] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,.8fr)] lg:gap-14">
         <div className="min-w-0">
           <SectionHeading
+            className="md:text-left"
             eyebrow="दस्तावेज़ साक्षरता · लैब रिपोर्ट शिक्षा"
             title="लैब टेस्ट रिपोर्ट को सही तरीके से कैसे पढ़ें?"
             description="यह 24/10/2026 की भारी धातु परीक्षण रिपोर्ट का शैक्षिक उदाहरण है।"

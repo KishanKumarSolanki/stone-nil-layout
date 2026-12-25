@@ -28,7 +28,7 @@ export default function StoneTypesSection() {
     <section className="bg-paper py-[54px] lg:py-[70px]" id="understand">
       <div className="mx-auto w-[92%] max-w-[1160px]">
         <SectionHeading
-          className="mx-auto mb-[38px] text-center [&_.heading-eyebrow]:justify-center"
+          className="mx-auto mb-[38px] text-center md:text-center [&_.heading-eyebrow]:justify-center"
           eyebrow="पहले बुनियादी बात समझें"
           title="हर “पथरी” एक जैसी नहीं होती।"
           description="किडनी स्टोन और पित्ताशय की पथरी शरीर के अलग-अलग अंगों में बनती हैं। इसलिए इनके लक्षण, जांच प्रक्रिया और देखभाल के तरीके भी भिन्न हो सकते हैं।"
