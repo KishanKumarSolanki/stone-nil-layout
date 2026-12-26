@@ -10,6 +10,7 @@ const stoneTypes = [
     className: "border-t-green",
     image: "/images/kidney-education.svg",
     imageAlt: "किडनी और मूत्र-मार्ग का सरल शैक्षिक चित्र",
+    imageClassName: "h-[118px] w-[126px] max-[650px]:h-[88px] max-[650px]:w-[92px]",
   },
   {
     number: "02 / पित्ताशय",
@@ -18,8 +19,9 @@ const stoneTypes = [
       "पित्ताशय पित्त रस जमा करता है। पथरी बिना लक्षण भी हो सकती है; कुछ लोगों को भोजन के बाद ऊपरी पेट में दर्द होता है।",
     tag: "पाचन-तंत्र",
     className: "border-t-gold",
-    image: "/images/gallbladder-education.svg",
-    imageAlt: "लिवर और पित्ताशय का सरल शैक्षिक चित्र",
+    image: "/images/gallbladder-stones.png",
+    imageAlt: "पित्ताशय में पथरी का शैक्षिक चित्र",
+    imageClassName: "h-[118px] w-[176px] max-[650px]:h-[88px] max-[650px]:w-[136px]",
   },
 ];
 
@@ -39,7 +41,7 @@ export default function StoneTypesSection() {
               <div className="flex h-28 items-start justify-between">
                 <span className="pt-1 text-[11.5px] font-extrabold tracking-[0.08em] text-green">{stone.number}</span>
                 <img
-                  className="h-[118px] w-[126px] object-contain max-[650px]:h-[88px] max-[650px]:w-[92px]"
+                  className={`${stone.imageClassName} object-contain`}
                   src={stone.image}
                   alt={stone.imageAlt}
                   loading="lazy"

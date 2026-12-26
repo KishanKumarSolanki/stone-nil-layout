@@ -51,41 +51,17 @@ export default function ProductLabelEducationSection() {
           description="स्रोत चित्रों में दिए गए वेलनेस, हर्बल और गुणवत्ता-संबंधी शब्दों को समझने के लिए तीन सरल जांचें।"
         />
 
-        <div className="grid items-stretch gap-6 lg:grid-cols-[.78fr_1.22fr]">
-          <figure className="m-0 grid min-h-[335px] content-center justify-items-center rounded-[10px] border border-[#dce6d6] bg-[linear-gradient(145deg,#f7f8ec,#fffaf0)] px-6 py-5 max-[650px]:min-h-[235px]">
-            <img
-              className="w-full max-w-[275px] max-[650px]:w-[70%] max-[650px]:max-w-[240px]"
-              src="/images/label-literacy.svg"
-              alt="लेबल पढ़ने और जानकारी की जांच करने का शैक्षिक चित्र"
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption className="mt-2.5 max-w-[270px] text-center text-xs leading-[1.65] text-muted">लेबल पर क्या लिखा है और क्या साबित होता है—दोनों अलग प्रश्न हैं।</figcaption>
-            <div className="mt-3 flex w-full max-w-[280px] items-center gap-3 rounded-lg border border-[#91643b] bg-[linear-gradient(120deg,#4b1714,#26100e)] px-3 py-2.5">
-              <img
-                className="h-20 w-16 shrink-0 object-contain [mix-blend-mode:screen]"
-                src="/images/stone-nil-bottle.png"
-                alt="लेबल-पठन के शैक्षिक उदाहरण में दिखाया गया Stone Nil पैक"
-                loading="lazy"
-                decoding="async"
-              />
-              <p className="m-0 text-[11px] leading-[1.6] text-[#f3e5c9]">
-                स्रोत चित्रों में दिखा उत्पाद-पैक—केवल लेबल समझने का उदाहरण।
-              </p>
-            </div>
-          </figure>
-          <div className="grid content-center gap-3">
-            {lessons.map((lesson, index) => (
-              <article className="grid grid-cols-[38px_1fr] gap-3.5 rounded-lg border border-[#e3dccd] bg-paper px-[18px] py-4 shadow-[0_6px_18px_#35200c0a] max-[650px]:gap-[11px] max-[650px]:p-3.5" key={lesson.title}>
-                <span className="grid size-9 place-items-center rounded-full bg-green-soft text-xs font-extrabold text-green-dark">{String(index + 1).padStart(2, "0")}</span>
-                <div>
-                  <h3 className="m-0 text-[15.5px] font-bold leading-[1.45] text-wine">{lesson.title}</h3>
-                  <p className="mb-[5px] mt-0.5 font-[Arial,sans-serif] text-[11.5px] font-bold text-green-dark">{lesson.source}</p>
-                  <p className="m-0 text-[12.5px] leading-[1.7] text-muted">{lesson.note}</p>
-                </div>
-              </article>
-            ))}
-          </div>
+        <div className="grid content-center gap-3">
+          {lessons.map((lesson, index) => (
+            <article className="grid grid-cols-[38px_1fr] gap-3.5 rounded-lg border border-[#e3dccd] bg-paper px-[18px] py-4 shadow-[0_6px_18px_#35200c0a] max-[650px]:gap-[11px] max-[650px]:p-3.5" key={lesson.title}>
+              <span className="grid size-9 place-items-center rounded-full bg-green-soft text-xs font-extrabold text-green-dark">{String(index + 1).padStart(2, "0")}</span>
+              <div>
+                <h3 className="m-0 text-[15.5px] font-bold leading-[1.45] text-wine">{lesson.title}</h3>
+                <p className="mb-[5px] mt-0.5 font-[Arial,sans-serif] text-[11.5px] font-bold text-green-dark">{lesson.source}</p>
+                <p className="m-0 text-[12.5px] leading-[1.7] text-muted">{lesson.note}</p>
+              </div>
+            </article>
+          ))}
         </div>
 
         <details className="group mt-5 rounded-lg border border-[#e5d9bf] bg-[#fffdf5]" id="label">
