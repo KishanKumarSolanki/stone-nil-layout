@@ -1,5 +1,3 @@
-import KidneyIllustration from "./KidneyIllustration.jsx";
-
 const highlights = [
   {
     label: (
@@ -9,12 +7,7 @@ const highlights = [
         बुनियादी समझ
       </>
     ),
-    icon: (
-      <>
-        <path d="M8.8 3.2C5.1 3.1 3 6.1 3 10s2 7 5.1 7c2.4 0 3.5-1.9 2.5-4-.7-1.5-1.5-2.2-1.5-3.3 0-1.1.6-2.2 1.5-2.7" />
-        <path d="M15.2 3.2c3.7-.1 5.8 2.9 5.8 6.8s-2 7-5.1 7c-2.4 0-3.5-1.9-2.5-4 .7-1.5 1.5-2.2 1.5-3.3 0-1.1-.6-2.2-1.5-2.7" />
-      </>
-    ),
+    iconSrc: "/images/hero-icon-kidney.png",
   },
   {
     label: (
@@ -24,12 +17,7 @@ const highlights = [
         लक्षण पहचानें
       </>
     ),
-    icon: (
-      <>
-        <path d="M12 3s6.5 7 6.5 11a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3Z" />
-        <path d="M9 15a3 3 0 0 0 3 3" />
-      </>
-    ),
+    iconSrc: "/images/hero-icon-droplet.png",
   },
   {
     label: (
@@ -39,12 +27,7 @@ const highlights = [
         साक्षरता
       </>
     ),
-    icon: (
-      <>
-        <path d="M4 5h10l5 5v9H4z" />
-        <path d="M14 5v5h5M7 14h8M7 17h5" />
-      </>
-    ),
+    iconSrc: "/images/hero-icon-report.png",
   },
   {
     label: (
@@ -54,81 +37,154 @@ const highlights = [
         कब मिलें
       </>
     ),
-    icon: (
-      <>
-        <path d="M12 3 20 6v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6l8-3Z" />
-        <path d="m8.5 12 2.2 2.2 4.8-5" />
-      </>
-    ),
+    iconSrc: "/images/hero-icon-doctor-shield.png",
   },
 ];
+
+const tickerItems = ["स्वास्थ्य जागरूकता", "दस्तावेज़ व लेबल साक्षरता", "सुरक्षित व संतुलित जानकारी"];
 
 export default function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-[linear-gradient(117deg,#21100d_0%,#501310_58%,#310d0d_100%)] text-white">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_77%_24%,#d5914359,transparent_35%),radial-gradient(ellipse_at_8%_85%,#55723b55,transparent_38%),radial-gradient(ellipse_at_48%_45%,#7c352066,transparent_45%)]" aria-hidden="true" />
-      <div className="pointer-events-none absolute -top-[260px] right-[-70px] size-[490px] rounded-full border border-[#e5c87924]" aria-hidden="true" />
-      <div className="pointer-events-none absolute -bottom-[260px] right-[70px] size-[340px] rounded-full border border-[#e5c87924]" aria-hidden="true" />
-      <div className="relative mx-auto grid w-[92%] max-w-[1160px] items-center gap-3 py-6 pb-[18px] md:gap-6 md:py-[38px] md:pb-[26px] lg:min-h-[530px] lg:grid-cols-[1.04fr_.96fr] lg:gap-7">
-        <div className="mx-auto max-w-[640px] text-center md:mx-0 md:text-left">
-          <p className="mx-auto mb-3 inline-flex items-center gap-2 rounded-md bg-[#f4df91] px-3 py-1.5 text-[13px] font-bold text-[#4a2614] md:mx-0 md:mb-4 md:px-[13px] md:text-sm">
-            <span className="text-[13px] text-[#2b6f3b]" aria-hidden="true">✳</span> आज से करें अपनी सेहत की बेहतर देखभाल · स्वास्थ्य शिक्षा
-          </p>
-          <h1 className="mx-auto max-w-[660px] text-[clamp(30px,8vw,38px)] font-extrabold leading-[1.18] tracking-[-0.03em] md:mx-0 md:text-[clamp(38px,4.4vw,58px)] md:leading-[1.22]">
-            किडनी और पित्ताशय
-            <br />
-            <span className="text-[#fff8ea]">की पथरी को</span>
-            <em className="block not-italic text-[#e6c57a]">सही जानकारी से समझें।</em>
-          </h1>
-          <p className="mx-auto mt-3 max-w-[590px] text-[13px] leading-[1.65] text-[#f1e5d8] md:mx-0 md:mt-[15px] md:text-[14.5px] md:leading-[1.85]">
-            इस गाइड में किडनी व पित्ताशय की पथरी, संभावित लक्षण, देखभाल और उत्पाद लेबल व
-            लैब रिपोर्ट पढ़ने की बातें सरल रूप में जानें।
-          </p>
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-3 md:mt-6 md:justify-start md:gap-[22px]">
-            <a className="inline-flex min-h-[46px] w-full min-w-0 items-center justify-center gap-2.5 rounded-md border border-[#f2d474] bg-gradient-to-r from-[#ffe675] via-[#f6b735] to-[#dc6413] px-4 py-2.5 text-[13px] font-extrabold text-[#42170d] shadow-[0_8px_25px_#14080670] transition hover:-translate-y-0.5 hover:brightness-105 md:min-h-[52px] md:w-auto md:min-w-[228px] md:px-[22px] md:text-sm">
-              लक्षण व जानकारी पढ़ें <span aria-hidden="true">↓</span>
-            </a>
-            <a className="text-[12.5px] font-bold text-[#f5e7d5] hover:underline md:text-[13.5px]" href="#features">
-              लेबल पढ़ना सीखें <span aria-hidden="true">→</span>
-            </a>
+      {/* Atmosphere */}
+      <div
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_30%,#d5914348,transparent_42%),radial-gradient(ellipse_at_4%_92%,#55723b40,transparent_40%),radial-gradient(ellipse_at_50%_40%,#7c352050,transparent_58%)]"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.05]"
+        style={{
+          backgroundImage:
+            "linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)",
+          backgroundSize: "56px 56px",
+        }}
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -top-[280px] -right-[120px] size-[560px] rounded-full border border-[#e5c87924] md:-right-[60px]"
+        aria-hidden="true"
+      />
+
+      <div className="relative mx-auto w-[92%] max-w-[1160px] py-10 md:py-14 lg:py-16">
+        <div className="grid items-center gap-10 lg:grid-cols-[1fr_1fr] lg:gap-8">
+          {/* Copy */}
+          <div className="mx-auto max-w-[620px] text-center lg:mx-0 lg:text-left">
+            <p className="inline-flex items-center gap-2 rounded-full border border-[#e2c46f]/40 bg-[#f4df91]/10 px-3.5 py-1.5 text-[12px] font-semibold text-[#f3dc9a] backdrop-blur-sm md:text-[13px]">
+              <span className="size-1.5 rounded-full bg-[#80c95f] shadow-[0_0_8px_#80c95f]" aria-hidden="true" />
+              आज से करें अपनी सेहत की बेहतर देखभाल · स्वास्थ्य शिक्षा
+            </p>
+
+            <h1 className="mt-6 text-[clamp(32px,8.5vw,40px)] leading-[1.35] font-extrabold tracking-[-0.02em] lg:text-[clamp(40px,4.4vw,56px)] lg:leading-[1.32]">
+              किडनी और पित्ताशय
+              <br />
+              <span className="text-[#fff8ea]">की पथरी को</span>
+              <em className="block bg-gradient-to-r from-[#ffe9a0] via-[#e6c57a] to-[#c9973f] bg-clip-text pb-1 text-transparent not-italic">
+                सही जानकारी से समझें।
+              </em>
+            </h1>
+
+            <p className="mx-auto mt-5 max-w-[560px] text-[14px] leading-[1.75] text-[#eadccd] md:text-[15.5px] md:leading-[1.85] lg:mx-0">
+              इस गाइड में किडनी व पित्ताशय की पथरी, संभावित लक्षण, देखभाल और उत्पाद लेबल व लैब रिपोर्ट पढ़ने की बातें सरल रूप में जानें।
+            </p>
+
+            <div className="mt-8 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center sm:justify-center lg:justify-start lg:gap-7">
+              <a
+                href="#care"
+                className="group inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl border border-[#f2d474]/80 bg-gradient-to-r from-[#ffe675] via-[#f6b735] to-[#dc6413] px-7 text-[14.5px] font-extrabold text-[#42170d] shadow-[0_12px_30px_-8px_#f6b73588,inset_0_1px_0_#fff6c0] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-8px_#f6b735aa] active:translate-y-0"
+              >
+                लक्षण व जानकारी पढ़ें
+                <span className="transition-transform duration-300 group-hover:translate-y-0.5" aria-hidden="true">↓</span>
+              </a>
+              <a
+                href="#features"
+                className="group inline-flex min-h-[44px] items-center justify-center gap-2 text-[14px] font-bold text-[#f5e7d5] transition-colors hover:text-[#ffe9a0]"
+              >
+                <span className="underline decoration-[#e2c46f]/50 underline-offset-[6px] group-hover:decoration-[#ffe9a0]">
+                  लेबल पढ़ना सीखें
+                </span>
+                <span className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+              </a>
+            </div>
           </div>
-        </div>
-        <div className="mx-auto w-full max-w-[520px]">
-          <div className="relative isolate min-h-[340px] w-full md:min-h-[400px] lg:min-h-[440px]">
-            <div className="pointer-events-none absolute inset-[11%_7%] -z-10 rounded-full bg-[radial-gradient(ellipse,#c37a2a36,#561b1521_53%,transparent_73%)]" />
-            <KidneyIllustration className="absolute right-[-1%] top-[8%] w-[min(54%,240px)] overflow-visible fill-[#9d302c] stroke-[#ffad61] opacity-[0.82] drop-shadow-[0_0_9px_#ff853c80] [stroke-width:5px] md:w-[min(60%,300px)]" />
+
+          {/* Visual stage */}
+          <div className="relative mx-auto h-[320px] w-full max-w-[520px] sm:h-[380px] lg:h-[440px]">
+            {/* Soft floor glow */}
+            <div
+              className="pointer-events-none absolute inset-x-[10%] bottom-[2%] h-[18%] rounded-[50%] bg-[#e0954a]/25 blur-2xl"
+              aria-hidden="true"
+            />
+            {/* Halo behind product */}
+            <div
+              className="pointer-events-none absolute inset-[6%_10%] rounded-full bg-[radial-gradient(ellipse,#e0954a38,#6a2a1a22_52%,transparent_72%)] blur-xl"
+              aria-hidden="true"
+            />
+
             <img
-              className="absolute bottom-0 left-1/2 z-[1] h-[340px] w-full -translate-x-1/2 object-contain [mix-blend-mode:screen] drop-shadow-[0_18px_20px_#0804036b] md:bottom-[-9px] md:left-[-2%] md:h-[400px] md:w-[92%] md:translate-x-0 lg:h-[min(100%,440px)] lg:w-[min(88%,425px)]"
+              className="pointer-events-none absolute top-[4%] right-[-4%] w-[min(62%,300px)] select-none object-contain opacity-[0.42] drop-shadow-[0_0_24px_#ff9f4d30] md:opacity-[0.5]"
+              src="/images/hero-kidney-illustration.png"
+              alt=""
+              aria-hidden="true"
+              decoding="async"
+            />
+
+            <img
+              className="absolute bottom-0 left-1/2 z-[1] h-full w-auto max-w-none -translate-x-1/2 object-contain drop-shadow-[0_24px_28px_#08040399]"
               src="/images/stone-nil-bottle.png"
               alt="लेबल-पठन शिक्षा के लिए प्रयुक्त संदर्भ उत्पाद पैक"
             />
-            <div className="absolute left-[4%] top-0 z-[2] grid size-[64px] rotate-[-10deg] content-center rounded-full border-2 border-[#d8b755] bg-[#174b35] text-center text-[#f3d77d] shadow-[0_0_0_3px_#1b110e,0_0_0_4px_#d8b755] md:left-[10%] md:top-[4%] md:size-[92px]">
-              <span className="text-base md:text-lg" aria-hidden="true">✳</span>
-              <small className="mt-0.5 text-[8px] font-bold leading-[1.3] md:text-[10px]">
+
+            {/* Seal anchored to bottle shoulder */}
+            <div className="absolute top-[6%] left-[12%] z-[2] grid size-[72px] rotate-[-10deg] content-center rounded-full border border-[#e2c46f] bg-gradient-to-br from-[#1f5c40] to-[#0f3324] text-center text-[#f3d77d] shadow-[0_0_0_3px_#1b110e,0_0_0_4px_#d8b75566,0_12px_24px_-8px_#000] md:size-[92px] lg:left-[10%]">
+              <span className="text-base leading-none md:text-lg" aria-hidden="true">✳</span>
+              <small className="mt-1 text-[9px] leading-[1.3] font-bold md:text-[10.5px]">
                 शैक्षिक
                 <br />
                 अध्ययन
               </small>
             </div>
           </div>
-          <div className="mt-3 grid grid-cols-2 gap-2 md:mt-4 md:grid-cols-4 md:gap-2.5" aria-label="मुख्य शिक्षा बिंदु">
-            {highlights.map((item, index) => (
-              <div className="flex min-w-0 items-center gap-2 rounded-lg border border-white/10 bg-white/5 p-2 text-left text-[10.5px] font-semibold leading-[1.4] text-[#f4ead7] md:flex-col md:gap-2 md:rounded-none md:border-0 md:bg-transparent md:p-0 md:text-center md:text-[11.5px] md:leading-[1.45]" key={index}>
-                <span className="grid size-9 shrink-0 place-items-center rounded-full border border-[#e2c46f] bg-[#e8bd5321] text-[#f0d478] shadow-[0_0_16px_#d1a34424] md:size-[46px]" aria-hidden="true">
-                  <svg className="size-5 md:size-[23px]" viewBox="0 0 24 24">{item.icon}</svg>
-                </span>
-                <span>{item.label}</span>
-              </div>
-            ))}
-          </div>
         </div>
+
+        {/* Highlights: full-width row */}
+        <ul
+          className="mt-10 grid grid-cols-2 gap-2.5 md:mt-12 md:gap-3 lg:grid-cols-4 lg:gap-4"
+          aria-label="मुख्य शिक्षा बिंदु"
+        >
+          {highlights.map((item, index) => (
+            <li
+              key={index}
+              className="group flex min-w-0 items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.06] p-3.5 text-left text-[12px] leading-[1.4] font-semibold text-[#f4ead7] shadow-[0_8px_20px_-12px_#000] backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#e2c46f]/40 hover:bg-white/[0.1] md:gap-4 md:p-4 md:text-[13px] lg:p-5"
+            >
+              <span
+                className="grid size-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#ffe9a0]/20 to-[#c9973f]/10 p-1.5 ring-1 ring-[#e2c46f]/40 transition-transform duration-300 group-hover:scale-105 md:size-12"
+                aria-hidden="true"
+              >
+                <img
+                  src={item.iconSrc}
+                  alt=""
+                  className="size-full object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.45)]"
+                  decoding="async"
+                />
+              </span>
+              <span>{item.label}</span>
+            </li>
+          ))}
+        </ul>
       </div>
-      <div className="relative mx-auto flex min-h-[46px] w-[92%] max-w-[1160px] items-center justify-start gap-2.5 overflow-x-auto whitespace-nowrap border-t border-white/10 text-[10px] tracking-[0.02em] text-[#e0d1c5] md:min-h-[54px] md:justify-center md:gap-5 md:text-xs">
-        <span>स्वास्थ्य जागरूकता</span>
-        <i className="size-1 shrink-0 rounded-full bg-[#dfc47e]" />
-        <span>दस्तावेज़ व लेबल साक्षरता</span>
-        <i className="size-1 shrink-0 rounded-full bg-[#dfc47e]" />
-        <span>सुरक्षित व संतुलित जानकारी</span>
+
+      {/* Ticker */}
+      <div className="relative border-t border-white/10 bg-black/15 backdrop-blur-sm">
+        <div className="mx-auto flex min-h-[48px] w-[92%] max-w-[1160px] items-center gap-3 overflow-x-auto whitespace-nowrap text-[11px] tracking-[0.02em] text-[#e0d1c5] [scrollbar-width:none] md:min-h-[56px] md:justify-center md:gap-6 md:text-[12.5px] [&::-webkit-scrollbar]:hidden">
+          {tickerItems.map((text, index) => (
+            <span key={text} className="flex shrink-0 items-center gap-3 md:gap-6">
+              {index > 0 && (
+                <i className="size-1 shrink-0 rounded-full bg-[#dfc47e] shadow-[0_0_6px_#dfc47e]" aria-hidden="true" />
+              )}
+              <span>{text}</span>
+            </span>
+          ))}
+        </div>
       </div>
     </section>
   );

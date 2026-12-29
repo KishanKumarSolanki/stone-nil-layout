@@ -29,22 +29,69 @@ const questions = [
 
 export default function FAQSection() {
   return (
-    <section className="bg-paper py-[54px] lg:py-[70px]" id="faq">
-      <div className="mx-auto grid w-[92%] max-w-[1160px] items-start gap-8 lg:grid-cols-[.68fr_1.32fr] lg:gap-[70px]">
-        <SectionHeading
-          className="max-w-none md:text-left"
-          eyebrow="स्पष्ट शैक्षिक उत्तर"
-          title="सामान्य सवाल"
-          description="आम जागरूकता के लिए सरल उत्तर—व्यक्तिगत स्वास्थ्य निर्णय के लिए योग्य चिकित्सक से परामर्श लें।"
-        />
-        <div className="border-t border-line">
-          {questions.map(([question, answer]) => (
-            <details className="group border-b border-line" key={question}>
-              <summary className="relative cursor-pointer list-none py-[18px] pr-10 text-[14.5px] font-bold leading-[1.5] text-[#3f2b26] [&::-webkit-details-marker]:hidden">
-                {question}
-                <span className="absolute right-1 top-3.5 text-[22px] font-normal text-green transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+    <section
+      className="relative overflow-hidden bg-[linear-gradient(160deg,#faf6e9_0%,#f3f7ea_60%,#edf3e4_100%)] py-[60px] lg:py-[88px]"
+      id="faq"
+    >
+      <div
+        className="pointer-events-none absolute -top-24 -left-24 size-80 rounded-full bg-[#d4af6a]/12 blur-3xl"
+        aria-hidden="true"
+      />
+
+      <div className="relative mx-auto grid w-[92%] max-w-[1160px] items-start gap-10 lg:grid-cols-[.68fr_1.32fr] lg:gap-[72px]">
+        <div className="lg:sticky lg:top-24">
+          <SectionHeading
+            className="max-w-none md:text-left"
+            eyebrow="स्पष्ट शैक्षिक उत्तर"
+            title="सामान्य सवाल"
+            description="आम जागरूकता के लिए सरल उत्तर—व्यक्तिगत स्वास्थ्य निर्णय के लिए योग्य चिकित्सक से परामर्श लें।"
+          />
+        </div>
+
+        <div className="grid gap-3">
+          {questions.map(([question, answer], index) => (
+            <details
+              key={question}
+              className="group overflow-hidden rounded-2xl border border-[#ded8c8] bg-white/75 shadow-[0_4px_16px_-10px_#35200c33] backdrop-blur-sm transition-all duration-300 open:border-[#b8893e]/50 open:shadow-[0_18px_34px_-18px_#35200c40]"
+            >
+              <summary className="relative flex cursor-pointer list-none items-center gap-4 p-5 pr-16 transition-colors duration-300 hover:bg-white/60 md:p-6 md:pr-20 [&::-webkit-details-marker]:hidden">
+                <span
+                  className="font-mono text-[11px] tracking-widest text-muted/60 transition-colors duration-300 group-open:text-[#b8893e]"
+                  aria-hidden="true"
+                >
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                <span className="text-[15px] leading-[1.5] font-bold text-[#3f2b26] md:text-base">
+                  {question}
+                </span>
+
+                <span
+                  className="absolute top-1/2 right-5 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-gradient-to-br from-[#2f6b47] to-[#123e2a] text-[#e8cf9a] shadow-[0_6px_14px_-6px_#123e2a] transition-transform duration-300 group-open:rotate-45 md:right-6"
+                  aria-hidden="true"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    className="size-4"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
               </summary>
-              <p className="mb-[18px] mt-[-4px] max-w-[680px] pr-5 text-[13.5px] leading-[1.85] text-muted">{answer}</p>
+
+              <div className="relative px-5 pb-5 md:px-6 md:pb-6">
+                <span
+                  className="mb-4 block h-px w-10 bg-gradient-to-r from-[#b8893e] to-transparent"
+                  aria-hidden="true"
+                />
+                <p className="max-w-[680px] text-[13.5px] leading-[1.85] text-muted">
+                  {answer}
+                </p>
+              </div>
             </details>
           ))}
         </div>
