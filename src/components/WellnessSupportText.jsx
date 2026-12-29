@@ -1,27 +1,27 @@
 const benefits = [
   {
     text: "प्राकृतिक आयुर्वेदिक जड़ी-बूटियां",
-    iconSrc: "/images/wellness-icon-leaf.png",
+    iconSrc: "/images/wellness-icon-leaf.webp",
   },
   {
     text: "दैनिक उपयोग के लिए उपयुक्त",
-    iconSrc: "/images/wellness-icon-sun.png",
+    iconSrc: "/images/wellness-icon-sun.webp",
   },
   {
     text: "प्राकृतिक हर्बल सामग्री",
-    iconSrc: "/images/wellness-icon-sprout.png",
+    iconSrc: "/images/wellness-icon-sprout.webp",
   },
   {
     text: "आसान सेवन प्रक्रिया",
-    iconSrc: "/images/wellness-icon-pill.png",
+    iconSrc: "/images/wellness-icon-pill.webp",
   },
   {
     text: "पाचन की सामान्य देखभाल",
-    iconSrc: "/images/wellness-icon-heart-pulse.png",
+    iconSrc: "/images/wellness-icon-heart-pulse.webp",
   },
   {
     text: "गुणवत्ता पर विशेष ध्यान",
-    iconSrc: "/images/wellness-icon-award.png",
+    iconSrc: "/images/wellness-icon-award.webp",
   },
 ];
 

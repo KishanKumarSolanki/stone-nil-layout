@@ -19,7 +19,7 @@ const videos = [
 
 export default function MediaLiteracySection() {
   return (
-    <section className="bg-[linear-gradient(135deg,#fffdf4,#f6f2e6)] py-[54px] lg:py-[70px]" id="videos">
+    <section className="bg-[#fdfaeb] py-[56px] lg:py-[76px]" id="videos">
       <div className="mx-auto w-[92%] max-w-[1160px]">
         <div className="mb-7 grid items-end gap-3.5 lg:grid-cols-[1fr_.85fr] lg:gap-[46px]">
           <SectionHeading
@@ -27,7 +27,7 @@ export default function MediaLiteracySection() {
             eyebrow="डिजिटल स्वास्थ्य साक्षरता"
             title="ऑनलाइन स्वास्थ्य वीडियो देखते समय क्या जांचें?"
           />
-          <p className="m-0 border-l-[3px] border-gold pb-1 pl-[18px] text-[13px] leading-[1.85] text-muted">
+          <p className="m-0 border-l-[3px] border-[#6b0e0f] pb-1 pl-[18px] text-[13px] leading-[1.85] text-[#644744]">
             इंटरनेट पर उपलब्ध स्वास्थ्य वीडियो विषय को समझने की शुरुआत हो सकते हैं,
             लेकिन हर जानकारी हर व्यक्ति के लिए उपयुक्त नहीं होती। निजी अनुभव को वैज्ञानिक
             प्रमाण या निश्चित परिणाम की गारंटी न मानें।
@@ -35,9 +35,9 @@ export default function MediaLiteracySection() {
         </div>
         <div className="grid grid-cols-1 gap-[22px] md:grid-cols-2">
           {videos.map((video) => (
-            <article className="overflow-hidden rounded-[10px] border border-line bg-paper shadow-soft" key={video.id}>
+            <article className="overflow-hidden rounded-2xl border border-[#eadcc9] bg-[#fffdf7] shadow-soft" key={video.id}>
               <a
-                className="relative block aspect-video w-full overflow-hidden bg-[#180f0d]"
+                className="relative block aspect-video w-full overflow-hidden bg-[#2b0909]"
                 href={`https://www.youtube.com/watch?v=${video.id}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -50,11 +50,11 @@ export default function MediaLiteracySection() {
                   loading="lazy"
                   decoding="async"
                 />
-                <span className="absolute left-1/2 top-1/2 grid size-[58px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/75 bg-[#521411e0] pl-[3px] text-xl text-white" aria-hidden="true">▶</span>
+                <span className="absolute left-1/2 top-1/2 grid size-[58px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-[#fdfaeb]/80 bg-[#6b0e0f]/90 pl-[3px] text-xl text-[#fdfaeb]" aria-hidden="true">▶</span>
               </a>
               <div className="px-5 py-[18px]">
-                <span className="text-sm font-extrabold text-green-dark">{video.label}</span>
-                <p className="mt-1.5 text-[13px] leading-[1.75] text-muted">{video.description}</p>
+                <span className="text-sm font-extrabold text-[#6b0e0f]">{video.label}</span>
+                <p className="mt-1.5 text-[13px] leading-[1.75] text-[#644744]">{video.description}</p>
               </div>
             </article>
           ))}

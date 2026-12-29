@@ -27,14 +27,14 @@ const questions = [
   ],
 ];
 
-export default function FAQSection() {
+export default function FAQSection({ onOpenModal }) {
   return (
     <section
-      className="relative overflow-hidden bg-[linear-gradient(160deg,#faf6e9_0%,#f3f7ea_60%,#edf3e4_100%)] py-[60px] lg:py-[88px]"
+      className="relative overflow-hidden bg-[#fdfaeb] py-[60px] lg:py-[88px]"
       id="faq"
     >
       <div
-        className="pointer-events-none absolute -top-24 -left-24 size-80 rounded-full bg-[#d4af6a]/12 blur-3xl"
+        className="pointer-events-none absolute -top-24 -left-24 size-80 rounded-full bg-[#e9b957]/18 blur-3xl"
         aria-hidden="true"
       />
 
@@ -52,22 +52,22 @@ export default function FAQSection() {
           {questions.map(([question, answer], index) => (
             <details
               key={question}
-              className="group overflow-hidden rounded-2xl border border-[#ded8c8] bg-white/75 shadow-[0_4px_16px_-10px_#35200c33] backdrop-blur-sm transition-all duration-300 open:border-[#b8893e]/50 open:shadow-[0_18px_34px_-18px_#35200c40]"
+              className="group overflow-hidden rounded-2xl border border-[#6b0e0f]/15 bg-[#fffdf7] shadow-[0_6px_18px_-10px_#38070822] transition-all duration-300 open:border-[#6b0e0f]/45 open:shadow-[0_18px_34px_-18px_#6b0e0f33]"
             >
-              <summary className="relative flex cursor-pointer list-none items-center gap-4 p-5 pr-16 transition-colors duration-300 hover:bg-white/60 md:p-6 md:pr-20 [&::-webkit-details-marker]:hidden">
+              <summary className="relative flex cursor-pointer list-none items-center gap-4 p-5 pr-16 transition-colors duration-300 hover:bg-[#fff9e8]/70 md:p-6 md:pr-20 [&::-webkit-details-marker]:hidden">
                 <span
-                  className="font-mono text-[11px] tracking-widest text-muted/60 transition-colors duration-300 group-open:text-[#b8893e]"
+                  className="font-display text-[18px] font-extrabold tracking-tight text-[#6b0e0f]/45 transition-colors duration-300 group-open:text-[#6b0e0f] sm:text-[22px]"
                   aria-hidden="true"
                 >
                   {String(index + 1).padStart(2, "0")}
                 </span>
 
-                <span className="text-[15px] leading-[1.5] font-bold text-[#3f2b26] md:text-base">
+                <span className="text-[15px] leading-[1.5] font-bold text-[#381313] md:text-base">
                   {question}
                 </span>
 
                 <span
-                  className="absolute top-1/2 right-5 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-gradient-to-br from-[#2f6b47] to-[#123e2a] text-[#e8cf9a] shadow-[0_6px_14px_-6px_#123e2a] transition-transform duration-300 group-open:rotate-45 md:right-6"
+                  className="absolute top-1/2 right-5 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-gradient-to-br from-[#6b0e0f] to-[#480708] text-[#fdfaeb] shadow-[0_6px_14px_-6px_rgba(107,14,15,0.45)] transition-transform duration-300 group-open:rotate-45 md:right-6"
                   aria-hidden="true"
                 >
                   <svg
@@ -85,16 +85,26 @@ export default function FAQSection() {
 
               <div className="relative px-5 pb-5 md:px-6 md:pb-6">
                 <span
-                  className="mb-4 block h-px w-10 bg-gradient-to-r from-[#b8893e] to-transparent"
+                  className="mb-4 block h-px w-10 bg-gradient-to-r from-[#6b0e0f] to-transparent"
                   aria-hidden="true"
                 />
-                <p className="max-w-[680px] text-[13.5px] leading-[1.85] text-muted">
+                <p className="max-w-[680px] text-[13.5px] leading-[1.85] text-[#644744]">
                   {answer}
                 </p>
               </div>
             </details>
           ))}
         </div>
+      </div>
+
+      <div className="relative mx-auto mt-10 flex w-[92%] max-w-[1160px] justify-center">
+        <button
+          type="button"
+          onClick={() => onOpenModal?.("सामान्य शैक्षिक सवाल / संपर्क जानकारी")}
+          className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-[#6b0e0f]/25 bg-[#6b0e0f] px-6 py-3.5 text-[13.5px] font-extrabold text-[#fdfaeb] shadow-[0_10px_24px_-10px_rgba(107,14,15,0.55)] transition hover:-translate-y-0.5 hover:bg-[#53090a]"
+        >
+          अपना सवाल पूछें / विवरण भरें <span aria-hidden="true">↗</span>
+        </button>
       </div>
     </section>
   );

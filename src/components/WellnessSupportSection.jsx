@@ -71,7 +71,7 @@ function Icon({ name }) {
       strokeWidth="1.6"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className="size-7"
+      className="size-5 sm:size-7"
       aria-hidden="true"
     >
       {iconPaths[name]}
@@ -81,54 +81,56 @@ function Icon({ name }) {
 
 export default function WellnessSupportSection() {
   return (
-    <section className="relative overflow-hidden bg-[radial-gradient(ellipse_at_top,#1d5a3d_0%,#0c3322_45%,#06190f_100%)] px-4 py-16 text-white md:py-24">
+    <section className="relative overflow-hidden bg-[#fdfaeb] px-3 py-14 text-[#381313] sm:px-4 md:py-24" id="wellness">
       <div
-        className="pointer-events-none absolute inset-0 opacity-[0.06]"
-        style={{
-          backgroundImage:
-            "linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)",
-          backgroundSize: "48px 48px",
-        }}
+        className="pointer-events-none absolute -top-24 -right-24 size-80 rounded-full bg-[#e9b957]/18 blur-3xl"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -bottom-24 -left-24 size-80 rounded-full bg-[#6b0e0f]/8 blur-3xl"
         aria-hidden="true"
       />
 
       <div className="relative mx-auto w-full max-w-[1160px]">
         <header className="mb-12 text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#d4af6a]/40 bg-[#d4af6a]/10 px-4 py-1.5 text-xs font-semibold tracking-[0.18em] text-[#e8cf9a] uppercase">
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#6b0e0f]/25 bg-[#6b0e0f]/[0.06] px-4 py-1.5 text-xs font-bold tracking-[0.14em] text-[#6b0e0f] uppercase">
             किडनी एवं पित्ताशय की सेहत के लिए
           </span>
-          <h2 className="mt-5 text-[clamp(32px,6vw,52px)] leading-[1.15] font-extrabold tracking-tight">
+          <h2 className="mt-5 text-[clamp(30px,5.5vw,48px)] leading-[1.2] font-extrabold tracking-tight text-[#6b0e0f]">
             आयुर्वेदिक{" "}
-            <span className="bg-gradient-to-r from-[#e8cf9a] to-[#c9a25a] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#6b0e0f] via-[#a32224] to-[#b87b22] bg-clip-text text-transparent">
               वेलनेस सपोर्ट
             </span>
           </h2>
-          <div className="mx-auto mt-5 h-px w-24 bg-gradient-to-r from-transparent via-[#d4af6a] to-transparent" />
-          <p className="mx-auto mt-5 max-w-2xl text-[15px] leading-relaxed text-[#cfdccf]">
+          <div className="mx-auto mt-5 h-px w-24 bg-gradient-to-r from-transparent via-[#6b0e0f]/45 to-transparent" />
+          <p className="mx-auto mt-5 max-w-2xl text-[15px] leading-relaxed text-[#644744]">
             सामान्य स्वास्थ्य जानकारी के साथ आयुर्वेदिक वेलनेस का सरल और सुव्यवस्थित परिचय।
           </p>
         </header>
 
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-3">
           {highlights.map((item, index) => (
             <li
               key={item.title}
-              className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-[#d4af6a]/50 hover:bg-white/[0.08] hover:shadow-[0_20px_40px_-20px_rgba(212,175,106,0.35)]"
+              className="group relative overflow-hidden rounded-2xl border border-[#6b0e0f]/15 bg-[#fffdf7] p-3.5 shadow-[0_8px_24px_-14px_#38070829] transition-all duration-300 hover:-translate-y-1 hover:border-[#6b0e0f]/40 hover:shadow-[0_20px_40px_-20px_rgba(107,14,15,0.22)] sm:p-6"
             >
-              <span className="absolute top-5 right-5 font-mono text-xs tracking-widest text-white/30">
+              <span
+                className="pointer-events-none absolute top-2 right-2.5 select-none font-display text-[54px] leading-none font-extrabold tracking-[-0.04em] text-[#6b0e0f]/[0.04] [-webkit-text-stroke:1.4px_rgba(107,14,15,0.2)] transition-all duration-300 group-hover:scale-105 group-hover:text-[#e9b957]/20 group-hover:[-webkit-text-stroke:1.6px_rgba(107,14,15,0.36)] sm:top-1/2 sm:right-4 sm:-translate-y-1/2 sm:text-[76px] sm:[-webkit-text-stroke:1.6px_rgba(107,14,15,0.2)]"
+                aria-hidden="true"
+              >
                 {String(index + 1).padStart(2, "0")}
               </span>
 
-              <div className="flex items-start gap-5">
-                <span className="relative grid size-16 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#e8cf9a] to-[#b8893e] text-[#0c3322] shadow-[0_8px_20px_-6px_rgba(212,175,106,0.6)] ring-1 ring-white/20 transition-transform duration-300 group-hover:scale-105">
+              <div className="relative z-[1] flex flex-col items-start gap-3 sm:flex-row sm:gap-5 sm:pr-20">
+                <span className="relative grid size-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#6b0e0f] to-[#480708] text-[#fdfaeb] shadow-[0_8px_20px_-6px_rgba(107,14,15,0.45)] ring-1 ring-[#e9b957]/40 transition-transform duration-300 group-hover:scale-105 sm:size-16 sm:rounded-2xl">
                   <Icon name={item.icon} />
                 </span>
 
-                <div className="pt-1">
-                  <h3 className="text-[17px] leading-snug font-bold text-[#fffaf0]">
+                <div className="min-w-0 sm:pt-1">
+                  <h3 className="text-[13.5px] leading-snug font-bold text-[#6b0e0f] sm:text-[17px]">
                     {item.title}
                   </h3>
-                  <span className="mt-3 block h-0.5 w-8 rounded-full bg-[#d4af6a] transition-all duration-300 group-hover:w-14" />
+                  <span className="mt-2 block h-0.5 w-7 rounded-full bg-[#e9b957] transition-all duration-300 group-hover:w-12 sm:mt-3 sm:w-8 sm:group-hover:w-14" />
                 </div>
               </div>
             </li>

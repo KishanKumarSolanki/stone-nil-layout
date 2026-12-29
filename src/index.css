@@ -1,20 +1,22 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Noto Sans Devanagari", sans-serif;
-  --color-wine: #64120f;
-  --color-wine-deep: #380707;
-  --color-green: #17833f;
-  --color-green-dark: #115f2e;
-  --color-green-soft: #e9f2e6;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --font-display: "Outfit", "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  --color-wine: #6b0e0f;
+  --color-wine-deep: #480708;
+  --color-red-brand: #6b0e0f;
+  --color-green: #6b0e0f;
+  --color-green-dark: #6b0e0f;
+  --color-green-soft: #f7eed6;
   --color-gold: #e9b957;
-  --color-cream: #fff9e8;
-  --color-paper: #fffdf3;
-  --color-ink: #3d211c;
-  --color-muted: #5d5045;
-  --color-line: #e7ddcb;
-  --shadow-soft: 0 12px 30px #35200c14;
+  --color-cream: #fdfaeb;
+  --color-paper: #fffdf5;
+  --color-ink: #381313;
+  --color-muted: #644744;
+  --color-line: #eadcc9;
+  --shadow-soft: 0 12px 30px #38070816;
 }
 
 @layer base {

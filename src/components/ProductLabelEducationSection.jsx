@@ -42,7 +42,7 @@ const verificationChecks = [
 
 export default function ProductLabelEducationSection() {
   return (
-    <section className="bg-[linear-gradient(135deg,#fff9e8,#f8f1dd)] py-[54px] lg:py-[70px]" id="features">
+    <section className="bg-[#fdfaeb] py-[56px] lg:py-[76px]" id="features">
       <div className="mx-auto w-[92%] max-w-[1160px]">
         <SectionHeading
           className="mb-7 max-w-[760px] md:text-left"
@@ -53,41 +53,52 @@ export default function ProductLabelEducationSection() {
 
         <div className="grid content-center gap-3">
           {lessons.map((lesson, index) => (
-            <article className="grid grid-cols-[38px_1fr] gap-3.5 rounded-lg border border-[#e3dccd] bg-paper px-[18px] py-4 shadow-[0_6px_18px_#35200c0a] max-[650px]:gap-[11px] max-[650px]:p-3.5" key={lesson.title}>
-              <span className="grid size-9 place-items-center rounded-full bg-green-soft text-xs font-extrabold text-green-dark">{String(index + 1).padStart(2, "0")}</span>
-              <div>
-                <h3 className="m-0 text-[15.5px] font-bold leading-[1.45] text-wine">{lesson.title}</h3>
-                <p className="mb-[5px] mt-0.5 font-[Arial,sans-serif] text-[11.5px] font-bold text-green-dark">{lesson.source}</p>
-                <p className="m-0 text-[12.5px] leading-[1.7] text-muted">{lesson.note}</p>
+            <article
+              className="group relative grid grid-cols-[44px_1fr] gap-4 overflow-hidden rounded-xl border border-[#eadcc9] bg-[#fffdf7] px-[18px] py-4 shadow-[0_6px_18px_#3807080d] max-[650px]:gap-[11px] max-[650px]:p-3.5"
+              key={lesson.title}
+            >
+              <span
+                className="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 select-none font-display text-[56px] leading-none font-extrabold tracking-[-0.04em] text-[#6b0e0f]/[0.04] [-webkit-text-stroke:1.4px_rgba(107,14,15,0.18)] transition-all duration-300 group-hover:text-[#e9b957]/20 group-hover:[-webkit-text-stroke:1.5px_rgba(107,14,15,0.3)] sm:text-[70px]"
+                aria-hidden="true"
+              >
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <span className="relative z-[1] grid size-11 place-items-center rounded-full bg-[#6b0e0f] font-display text-[15px] font-extrabold text-[#fdfaeb]">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div className="relative z-[1] pr-14 sm:pr-20">
+                <h3 className="m-0 text-[15.5px] font-bold leading-[1.45] text-[#6b0e0f]">{lesson.title}</h3>
+                <p className="mb-[5px] mt-0.5 font-display text-[11.5px] font-bold tracking-wide text-[#943521]">{lesson.source}</p>
+                <p className="m-0 text-[12.5px] leading-[1.7] text-[#644744]">{lesson.note}</p>
               </div>
             </article>
           ))}
         </div>
 
-        <details className="group mt-5 rounded-lg border border-[#e5d9bf] bg-[#fffdf5]" id="label">
-          <summary className="flex cursor-pointer list-none items-center justify-between px-[18px] py-3.5 text-[13px] font-extrabold text-green-dark [&::-webkit-details-marker]:hidden">
+        <details className="group mt-5 rounded-xl border border-[#e3d2b6] bg-[#fffdf7] shadow-sm" id="label">
+          <summary className="flex cursor-pointer list-none items-center justify-between px-[18px] py-3.5 text-[13px] font-extrabold text-[#6b0e0f] [&::-webkit-details-marker]:hidden">
             स्रोत चित्रों के सभी शब्द और विस्तृत जांच सूची देखें
-            <span className="text-2xl font-normal leading-none text-wine transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+            <span className="text-2xl font-normal leading-none text-[#6b0e0f] transition-transform group-open:rotate-45" aria-hidden="true">+</span>
           </summary>
-          <div className="grid gap-6 border-t border-[#ece3d1] px-5 pb-4 pt-1 md:grid-cols-2">
+          <div className="grid gap-6 border-t border-[#eadcc9] px-5 pb-4 pt-1 md:grid-cols-2">
             <div>
-              <h3 className="mb-2 mt-3 text-[13.5px] font-bold text-wine">चित्रों में लिखे उत्पाद-शब्द</h3>
-              <ul className="grid gap-[7px] pl-[18px] text-xs leading-[1.7] text-muted">
+              <h3 className="mb-2 mt-3 text-[13.5px] font-bold text-[#6b0e0f]">चित्रों में लिखे उत्पाद-शब्द</h3>
+              <ul className="grid gap-[7px] pl-[18px] text-xs leading-[1.7] text-[#644744]">
                 {sourceTerms.map((term) => (
                   <li key={term}>{term}</li>
                 ))}
               </ul>
             </div>
             <div>
-              <h3 className="mb-2 mt-3 text-[13.5px] font-bold text-wine">उपभोक्ता जांच सूची</h3>
-              <ul className="grid gap-[7px] pl-[18px] text-xs leading-[1.7] text-muted">
+              <h3 className="mb-2 mt-3 text-[13.5px] font-bold text-[#6b0e0f]">उपभोक्ता जांच सूची</h3>
+              <ul className="grid gap-[7px] pl-[18px] text-xs leading-[1.7] text-[#644744]">
                 {verificationChecks.map((check) => (
                   <li key={check}>{check}</li>
                 ))}
               </ul>
             </div>
           </div>
-          <p className="m-0 px-5 pb-4 text-xs leading-[1.7] text-[#554840]">
+          <p className="m-0 px-5 pb-4 text-xs leading-[1.7] text-[#644744]">
             पैक पर लिखे शब्द उत्पाद का परिचय देते हैं, चिकित्सा प्रमाण नहीं। किसी उत्पाद के
             उपयोग से पहले डॉक्टर से सलाह लें।
           </p>
