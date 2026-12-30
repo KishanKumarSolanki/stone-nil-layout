@@ -3,8 +3,7 @@ const navigationLinks = [
   ["#symptoms", "लक्षण"],
   ["#understand", "पथरी समझें"],
   ["#care", "देखभाल"],
-  ["#features", "लेबल पढ़ें"],
-  ["#report", "रिपोर्ट"],
+  ["#certifications", "प्रमाणन"],
   ["#faq", "सामान्य सवाल"],
 ];
 

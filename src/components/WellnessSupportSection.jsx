@@ -1,83 +1,29 @@
 const highlights = [
   {
     title: "प्राकृतिक आयुर्वेदिक जड़ी-बूटियां",
-    icon: "leaf",
+    iconSrc: "/images/wellness-icon-leaf.png",
   },
   {
     title: "दैनिक उपयोग के लिए उपयुक्त",
-    icon: "calendar",
+    iconSrc: "/images/wellness-icon-calendar.png",
   },
   {
     title: "प्राकृतिक हर्बल सामग्री",
-    icon: "sprout",
+    iconSrc: "/images/wellness-icon-sprout.png",
   },
   {
     title: "आसान सेवन प्रक्रिया",
-    icon: "droplet",
+    iconSrc: "/images/wellness-icon-droplet.png",
   },
   {
     title: "पाचन की सामान्य देखभाल",
-    icon: "heart-pulse",
+    iconSrc: "/images/wellness-icon-heart-pulse.png",
   },
   {
     title: "गुणवत्ता पर विशेष ध्यान",
-    icon: "shield",
+    iconSrc: "/images/wellness-icon-shield.png",
   },
 ];
-
-const iconPaths = {
-  leaf: (
-    <>
-      <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z" />
-      <path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12" />
-    </>
-  ),
-  calendar: (
-    <>
-      <rect x="3" y="4" width="18" height="18" rx="2" />
-      <path d="M16 2v4M8 2v4M3 10h18" />
-      <path d="m9 16 2 2 4-4" />
-    </>
-  ),
-  sprout: (
-    <>
-      <path d="M7 20h10" />
-      <path d="M10 20c5.5-2.5.8-6.4 3-10" />
-      <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" />
-      <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
-    </>
-  ),
-  droplet: <path d="M12 2.7s6 6.3 6 11a6 6 0 0 1-12 0c0-4.7 6-11 6-11z" />,
-  "heart-pulse": (
-    <>
-      <path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .9-4.5 2.5C10.5 3.9 9.3 3 7.5 3A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z" />
-      <path d="M3.5 12.5h3l1.5-2.5 2 5 1.5-2.5h1" />
-    </>
-  ),
-  shield: (
-    <>
-      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-      <path d="m9 12 2 2 4-4" />
-    </>
-  ),
-};
-
-function Icon({ name }) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.6"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="size-5 sm:size-7"
-      aria-hidden="true"
-    >
-      {iconPaths[name]}
-    </svg>
-  );
-}
 
 export default function WellnessSupportSection() {
   return (
@@ -121,9 +67,18 @@ export default function WellnessSupportSection() {
                 {String(index + 1).padStart(2, "0")}
               </span>
 
-              <div className="relative z-[1] flex flex-col items-start gap-3 sm:flex-row sm:gap-5 sm:pr-20">
-                <span className="relative grid size-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#6b0e0f] to-[#480708] text-[#fdfaeb] shadow-[0_8px_20px_-6px_rgba(107,14,15,0.45)] ring-1 ring-[#e9b957]/40 transition-transform duration-300 group-hover:scale-105 sm:size-16 sm:rounded-2xl">
-                  <Icon name={item.icon} />
+              <div className="relative z-[1] flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5 sm:pr-20">
+                <span
+                  className="relative grid size-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#6b0e0f] to-[#480708] p-1.5 shadow-[0_8px_20px_-6px_rgba(107,14,15,0.45)] ring-1 ring-[#e9b957]/45 transition-transform duration-300 group-hover:scale-105 sm:size-16 sm:rounded-2xl sm:p-2"
+                  aria-hidden="true"
+                >
+                  <img
+                    src={item.iconSrc}
+                    alt=""
+                    className="size-full object-contain drop-shadow-[0_3px_6px_rgba(0,0,0,0.45)]"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </span>
 
                 <div className="min-w-0 sm:pt-1">

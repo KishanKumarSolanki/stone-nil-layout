@@ -177,14 +177,14 @@ export default function Hero({ onOpenModal }) {
               आज से करें अपनी सेहत की बेहतर देखभाल · स्वास्थ्य शिक्षा
             </p>
 
-            <h1 className="mt-6 text-[clamp(32px,8.5vw,40px)] leading-[1.35] font-extrabold tracking-[-0.02em] lg:text-[clamp(40px,4.4vw,56px)] lg:leading-[1.32]">
+            <h2 className="mt-6 text-[clamp(32px,8.5vw,40px)] leading-[1.35] font-extrabold tracking-[-0.02em] lg:text-[clamp(40px,4.4vw,56px)] lg:leading-[1.32]">
               किडनी और पित्ताशय
               <br />
               <span className="text-[#fff8ea]">की पथरी को</span>
               <em className="block bg-gradient-to-r from-[#ffe9a0] via-[#e6c57a] to-[#c9973f] bg-clip-text pb-1 text-transparent not-italic">
                 सही जानकारी से समझें।
               </em>
-            </h1>
+            </h2>
 
             <p className="mx-auto mt-5 max-w-[560px] text-[14px] leading-[1.75] text-[#eadccd] md:text-[15.5px] md:leading-[1.85] lg:mx-0">
               इस गाइड में किडनी व पित्ताशय की पथरी, संभावित लक्षण, देखभाल और उत्पाद लेबल व लैब रिपोर्ट पढ़ने की बातें सरल रूप में जानें।

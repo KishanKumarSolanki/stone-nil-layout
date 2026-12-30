@@ -1,24 +1,22 @@
-import SectionHeading from "./SectionHeading.jsx";
-
 const symptoms = [
   {
     title: "पेशाब करते समय जलन होना",
-    image: "/images/symptom-burn.webp",
-    imageAlt: "पेशाब करते समय जलन के लक्षण का छोटा शैक्षिक चित्र",
+    image: "/images/symptom-burn.jpg",
+    imageAlt: "पेशाब करते समय जलन के लक्षण का शैक्षिक चित्र",
   },
   {
     title: "पेशाब का रुक-रुककर आना",
-    image: "/images/symptom-flow.webp",
-    imageAlt: "पेशाब रुक-रुककर आने के संकेत का छोटा शैक्षिक चित्र",
+    image: "/images/symptom-flow.jpg",
+    imageAlt: "पेशाब रुक-रुककर आने के संकेत का शैक्षिक चित्र",
   },
   {
     title: "खाना खाने के बाद तेज़ दर्द होना",
-    image: "/images/symptom-after-meal.webp",
+    image: "/images/symptom-after-meal.jpg",
     imageAlt: "भोजन के बाद पेट में तेज़ दर्द का शैक्षिक चित्र",
   },
   {
     title: "पेट और कमर में भारीपन व दर्द महसूस होना",
-    image: "/images/symptom-back-ache.webp",
+    image: "/images/symptom-back-ache.jpg",
     imageAlt: "पेट और कमर में भारीपन व दर्द का शैक्षिक चित्र",
   },
   {
@@ -30,9 +28,12 @@ const symptoms = [
 
 export default function SymptomsSection() {
   return (
-    <section className="relative overflow-hidden bg-[#6b0e0f] py-[60px] text-[#fdfaeb] lg:py-[84px]" id="symptoms">
+    <section
+      className="relative isolate overflow-hidden bg-[linear-gradient(120deg,#2c0809_0%,#6b0e0f_52%,#420708_100%)] py-12 text-[#fdfaeb] md:py-16 lg:py-20"
+      id="symptoms"
+    >
       <div
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,#4a0708_0%,transparent_55%),radial-gradient(ellipse_at_top_right,#8c191b_0%,transparent_50%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,#d591432e_0%,transparent_45%),radial-gradient(ellipse_at_bottom_left,#420607_0%,transparent_55%)]"
         aria-hidden="true"
       />
       <div
@@ -44,25 +45,35 @@ export default function SymptomsSection() {
         }}
         aria-hidden="true"
       />
+      <div
+        className="pointer-events-none absolute -top-[260px] -right-[110px] size-[520px] rounded-full border border-[#e9b957]/15"
+        aria-hidden="true"
+      />
 
       <div className="relative mx-auto w-[92%] max-w-[1160px]">
-        <SectionHeading
-          dark
-          className="mx-auto mb-10 max-w-[780px] text-center md:text-center [&_.heading-eyebrow]:justify-center"
-          eyebrow="लक्षण शिक्षा · स्वास्थ्य जागरूकता"
-          title="पथरी से होने वाली समस्याओं के लक्षण"
-          description="लक्षणों के कई कारण हो सकते हैं; केवल इनसे पथरी का निदान नहीं किया जा सकता।"
-        />
+        <header className="mx-auto mb-10 max-w-[820px] text-center">
+          <p className="inline-flex items-center gap-2 rounded-full border border-[#e9b957]/40 bg-[#fdfaeb]/[0.08] px-4 py-1.5 text-[12px] font-bold tracking-[0.04em] text-[#f3d77d] backdrop-blur-sm md:text-[13px]">
+            <span className="size-1.5 rounded-full bg-[#f3d77d] shadow-[0_0_8px_#f3d77d]" aria-hidden="true" />
+            लक्षण शिक्षा · स्वास्थ्य जागरूकता
+          </p>
+          <h1 className="mt-5 text-[clamp(30px,5.2vw,50px)] leading-[1.3] font-extrabold tracking-[-0.02em] text-[#fdfaeb]">
+            पथरी से होने वाली समस्याओं के लक्षण
+          </h1>
+          <p className="mx-auto mt-3.5 max-w-[680px] text-[14.5px] leading-[1.8] text-[#f4e4db] md:text-[15.5px]">
+            लक्षणों के कई कारण हो सकते हैं; केवल इनसे पथरी का निदान नहीं किया जा सकता।
+          </p>
+        </header>
 
         <div className="grid items-stretch gap-6 lg:grid-cols-[.76fr_1.24fr] lg:gap-7">
           {/* Left awareness card */}
           <aside className="flex flex-col overflow-hidden rounded-3xl border border-[#e9b957]/55 bg-gradient-to-b from-[#fdfaeb] to-[#f8eccb] shadow-[0_24px_48px_-18px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.9)]">
-            <div className="relative overflow-hidden">
+            <div className="relative overflow-hidden bg-[#f6efe0]">
               <img
-                className="h-[250px] w-full origin-left scale-[1.08] object-cover object-[12%_70%] sm:h-[290px]"
-                src="/images/stone-pain-awareness.webp"
-                alt="पेट में दर्द से परेशान व्यक्ति"
-                loading="lazy"
+                className="aspect-[4/3] w-full object-cover object-[50%_18%]"
+                src="/images/stone-pain-awareness.jpg"
+                alt="पेट व कमर के हिस्से में दर्द से परेशान व्यक्ति"
+                loading="eager"
+                fetchPriority="high"
                 decoding="async"
               />
               <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full border border-[#e9b957]/70 bg-[#6b0e0f]/90 px-3 py-1 text-[11px] font-bold text-[#fdfaeb] shadow-md backdrop-blur-sm">
@@ -71,7 +82,7 @@ export default function SymptomsSection() {
               </span>
             </div>
             <div className="flex flex-1 flex-col justify-center p-6">
-              <h3 className="m-0 text-xl font-extrabold leading-tight text-[#6b0e0f]">लक्षण ≠ निदान</h3>
+              <h2 className="m-0 text-xl font-extrabold leading-tight text-[#6b0e0f]">लक्षण ≠ निदान</h2>
               <span className="mt-2.5 block h-0.5 w-12 rounded-full bg-gradient-to-r from-[#6b0e0f] to-[#e9b957]" aria-hidden="true" />
               <p className="mt-3 text-[13px] leading-[1.75] text-[#5e3e3b]">
                 पेट या कमर का दर्द कई कारणों से हो सकता है। सही वजह जांच के बाद ही पता चलती है।
@@ -99,21 +110,21 @@ export default function SymptomsSection() {
                     </span>
 
                     <div className="relative z-[1] flex items-center gap-3.5 pr-14 sm:pr-16">
-                      {/* Small framed symptom thumbnail */}
-                      <span className="relative size-14 shrink-0 overflow-hidden rounded-xl border border-[#6b0e0f]/25 bg-[#fffdf7] p-0.5 shadow-[0_8px_16px_-8px_rgba(56,7,8,0.45)] ring-1 ring-[#e9b957]/55 transition-transform duration-300 group-hover:scale-105 sm:size-15">
+                      {/* Crisp framed symptom thumbnail */}
+                      <span className="relative size-16 shrink-0 overflow-hidden rounded-xl border border-[#6b0e0f]/25 bg-[#fffdf7] p-0.5 shadow-[0_8px_16px_-8px_rgba(56,7,8,0.45)] ring-1 ring-[#e9b957]/55 transition-transform duration-300 group-hover:scale-105 sm:size-[72px]">
                         <img
                           className="size-full rounded-[9px] object-cover"
                           src={symptom.image}
                           alt={symptom.imageAlt}
-                          loading="lazy"
+                          loading="eager"
                           decoding="async"
                         />
                       </span>
 
                       <div className="min-w-0 flex-1">
-                        <h3 className="m-0 text-[14.5px] leading-[1.45] font-extrabold text-[#6b0e0f] md:text-[15px]">
+                        <h2 className="m-0 text-[14.5px] leading-[1.45] font-extrabold text-[#6b0e0f] md:text-[15px]">
                           {symptom.title}
-                        </h3>
+                        </h2>
                         <span
                           className="mt-2 block h-0.5 w-7 rounded-full bg-[#e9b957] transition-all duration-300 group-hover:w-12"
                           aria-hidden="true"

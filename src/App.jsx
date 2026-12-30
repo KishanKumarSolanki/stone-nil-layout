@@ -7,20 +7,18 @@ import StoneNilTrustText from "./components/StoneNilTrustText.jsx";
 import SymptomsSection from "./components/SymptomsSection.jsx";
 import StoneTypesSection from "./components/StoneTypesSection.jsx";
 import CareGuidanceSection from "./components/CareGuidanceSection.jsx";
-import ProductLabelEducationSection from "./components/ProductLabelEducationSection.jsx";
-import LabReportSection from "./components/LabReportSection.jsx";
+import CertificationsSection from "./components/CertificationsSection.jsx";
 import MediaLiteracySection from "./components/MediaLiteracySection.jsx";
 import UrgentHelpSection from "./components/UrgentHelpSection.jsx";
 import FAQSection from "./components/FAQSection.jsx";
 import Footer from "./components/Footer.jsx";
+import FooterFormSection from "./components/FooterFormSection.jsx";
 import DetailsModal from "./components/DetailsModal.jsx";
 
 export default function App() {
   const [modalOpen, setModalOpen] = useState(false);
-  const [modalTopic, setModalTopic] = useState("");
 
-  const openDetailsModal = (topic = "") => {
-    setModalTopic(topic);
+  const openDetailsModal = () => {
     setModalOpen(true);
   };
 
@@ -28,23 +26,22 @@ export default function App() {
     <>
       {/* <Header onOpenModal={openDetailsModal} /> */}
       <main>
-        <Hero onOpenModal={openDetailsModal} />
+        <SymptomsSection />
         <WellnessSupportSection />
         <StoneNilFeaturesText />
         <StoneNilTrustText />
-        <SymptomsSection />
+        <Hero onOpenModal={openDetailsModal} />
         <StoneTypesSection />
         <CareGuidanceSection />
-        <ProductLabelEducationSection />
-        <LabReportSection />
+        <CertificationsSection />
         <MediaLiteracySection />
         <UrgentHelpSection />
         <FAQSection onOpenModal={openDetailsModal} />
+        <FooterFormSection />
       </main>
       <Footer onOpenModal={openDetailsModal} />
       <DetailsModal
         isOpen={modalOpen}
-        initialTopic={modalTopic}
         onClose={() => setModalOpen(false)}
       />
     </>
